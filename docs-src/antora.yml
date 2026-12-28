@@ -1,0 +1,5 @@
+name: drakonjs-docs
+title: DRAKON JavaScript Docs
+version: 3.1.10
+nav:
+  - modules/ROOT/nav.adoc

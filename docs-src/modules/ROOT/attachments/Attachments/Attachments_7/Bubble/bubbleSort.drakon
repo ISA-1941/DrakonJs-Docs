@@ -1,0 +1,84 @@
+{
+    "type": "drakon",
+    "items": {
+        "1": {
+            "type": "end"
+        },
+        "2": {
+            "type": "branch",
+            "branchId": 0,
+            "one": "3"
+        },
+        "3": {
+            "type": "action",
+            "one": "4",
+            "content": "swapped = true"
+        },
+        "4": {
+            "type": "loopbegin",
+            "one": "5",
+            "content": "i = 0; swapped && i < arr.length - 1; i++"
+        },
+        "5": {
+            "type": "action",
+            "one": "6",
+            "content": "swapped = false"
+        },
+        "6": {
+            "type": "loopbegin",
+            "one": "7",
+            "content": "j = 0; j < arr.length - 1 - i; j++"
+        },
+        "7": {
+            "type": "question",
+            "one": "8",
+            "two": "12",
+            "flag1": 1,
+            "content": "arr[j] > arr[j + 1]"
+        },
+        "8": {
+            "type": "action",
+            "one": "9",
+            "content": "temp = arr[j]"
+        },
+        "9": {
+            "type": "action",
+            "one": "10",
+            "content": "arr[j] = arr[j + 1]"
+        },
+        "10": {
+            "type": "action",
+            "one": "11",
+            "content": "arr[j + 1] = temp"
+        },
+        "11": {
+            "type": "action",
+            "one": "12",
+            "content": "swapped = true"
+        },
+        "12": {
+            "type": "loopend",
+            "one": "13",
+            "content": ""
+        },
+        "13": {
+            "type": "action",
+            "one": "14",
+            "content": "console.log('i = ', i, arr)"
+        },
+        "14": {
+            "type": "loopend",
+            "one": "1",
+            "content": ""
+        }
+    },
+    "keywords": {
+        "function": true,
+        "machine": false,
+        "async": false,
+        "export": false,
+        "algoprop": false,
+        "lazy": false
+    },
+    "params": "arr"
+}
