@@ -42,8 +42,8 @@ The book also discusses how to choose a data structure for a particular task, ta
 |:-:|---|
 | 1 | Abstract Data Types |
 | 2 | JavaScript Overview |
-| 3 | DRAKON Visual Language |
-| 4 | Implementation of ADTs in JavaScript |
+| 3 | Implementation of ADTs in JavaScript |
+| 4 | DRAKON Visual Language |
 | 5 | Complexity Analysis |
 | 6 | Basic Search Algorithms |
 | 7 | Basic Sort Algorithms |
