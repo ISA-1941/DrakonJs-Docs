@@ -1,1 +1,7 @@
 <script src="{{{uiRootPath}}}/js/nav-hamburgers.js"></script>
+<script>
+document.querySelectorAll('a.image[href="self"]').forEach(function (a) {
+  var img = a.querySelector('img');
+  if (img) a.href = img.src;
+});
+</script>
