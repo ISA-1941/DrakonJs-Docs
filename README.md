@@ -71,7 +71,7 @@ This is the first public version of a substantial work. Errors and omissions are
 
 As a non-native English speaker, I also welcome suggestions on the clarity and phrasing of the text.
 
-Please report problems or share suggestions through **[GitHub Issues](https://github.com/YOUR-USER/YOUR-REPO/issues]([https://github.com/ISA-1941/DrakonJs-Docs/issues])**. Where possible, include the section, a link to the relevant page, and a small example that demonstrates the issue.
+Please report problems or share suggestions through **[GitHub Issues](https://github.com/ISA-1941/DrakonJs-Docs/issues)**. Where possible, include the section, a link to the relevant page, and a small example that demonstrates the issue.
 
 ## A note from the author
 
