@@ -3,7 +3,7 @@
 
 *by Sergey Ivanov*
 
-📖 **[Read the book online — free]([https://YOUR-BOOK-URL](https://isa-1941.github.io/DrakonJs-Docs/drakonjs-docs/3.1.10/index.html))**
+📖 **[Read the book online — free](https://isa-1941.github.io/DrakonJs-Docs/)**
 <p align="center">
   <a href="https://isa-1941.github.io/DrakonJs-Docs/drakonjs-docs/3.1.10/index.html">
     <img src="https://github.com/ISA-1941/DrakonJs-Docs/raw/main/docs-src/modules/ROOT/assets/images/Cover_ReadMeGrey.svg"
