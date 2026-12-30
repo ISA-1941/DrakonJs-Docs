@@ -27,7 +27,7 @@
         "43": {
             "type": "question",
             "one": "44",
-            "two": "40",
+            "two": "50",
             "flag1": 1,
             "content": "data[i] === value"
         },
@@ -50,6 +50,23 @@
             "type": "action",
             "one": "41",
             "content": "console.log(\"size = \", size);"
+        },
+        "50": {
+            "type": "question",
+            "one": "51",
+            "two": "40",
+            "flag1": 1,
+            "content": "data[i] > value"
+        },
+        "51": {
+            "type": "action",
+            "one": "53",
+            "content": "console.log(\n    'The element value',\n    value,\n    'is missing. Steps =',\n    i + 1\n);"
+        },
+        "53": {
+            "type": "action",
+            "one": "40",
+            "content": "return "
         }
     },
     "keywords": {

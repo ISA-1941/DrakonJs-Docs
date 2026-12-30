@@ -11,45 +11,61 @@
         },
         "3": {
             "type": "action",
-            "one": "4",
+            "one": "49",
             "content": "size = data.length"
         },
-        "4": {
-            "type": "action",
-            "one": "36",
-            "content": "i = -1"
+        "40": {
+            "type": "loopend",
+            "one": "48",
+            "content": ""
         },
-        "5": {
-            "type": "question",
-            "one": "1",
-            "two": "29",
-            "flag1": 0,
-            "content": "true"
+        "41": {
+            "type": "loopbegin",
+            "one": "43",
+            "content": "i = 0; i < size; i++"
         },
-        "29": {
+        "43": {
             "type": "question",
-            "one": "30",
-            "two": "36",
+            "one": "44",
+            "two": "50",
             "flag1": 1,
-            "content": "data[i] >= value"
+            "content": "data[i] === value"
         },
-        "30": {
+        "44": {
             "type": "action",
-            "one": "38",
-            "content": "console.log(\n    \"The element value -->\",\n    value\n)"
+            "one": "46",
+            "content": "console.log(\n    'The element value -->',\n    value,\n    'found at index =',\n    i,\n    'Steps =',\n    i + 1\n);"
         },
-        "36": {
-            "type": "arrow-loop",
-            "one": "37"
-        },
-        "37": {
+        "46": {
             "type": "action",
-            "one": "5",
-            "content": "i++"
+            "one": "40",
+            "content": "return "
         },
-        "38": {
+        "48": {
             "type": "action",
-            "one": "36",
+            "one": "1",
+            "content": "console.log(\n    'The element value',\n    value,\n    'is missing. Steps =',\n    size\n);"
+        },
+        "49": {
+            "type": "action",
+            "one": "41",
+            "content": "console.log(\"size = \", size);"
+        },
+        "50": {
+            "type": "question",
+            "one": "51",
+            "two": "40",
+            "flag1": 1,
+            "content": "data[i] > value"
+        },
+        "51": {
+            "type": "action",
+            "one": "52",
+            "content": "console.log(\n    'The element value',\n    value,\n    'is missing. Steps =',\n    i + 1\n);"
+        },
+        "52": {
+            "type": "action",
+            "one": "40",
             "content": "return "
         }
     },
