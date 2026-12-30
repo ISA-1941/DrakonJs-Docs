@@ -86,3 +86,7 @@ The book was prepared on a laptop running Ubuntu and published with Antora and G
 Sharing the book with students, teachers, and fellow programmers is also a valuable way to help.
 
 Thank you for reading, experimenting, and sharing your thoughts.
+
+## License
+
+© 2026 Sergey Ivanov. The text, figures and diagrams are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The code, including the editable `.drakon` files, is licensed under the [MIT License](LICENSE-CODE). See [LICENSE.md](LICENSE.md) for details.

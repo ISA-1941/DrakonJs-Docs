@@ -876,3 +876,13 @@ i {
 .doc a.experiment-link:hover {
     color: #ffd08a !important;
 }
+/* Footer: larger black text on a light background */
+footer.footer {
+  background: #e1e1e1;
+  color: #000;
+  font-size: 1rem;
+}
+footer.footer a {
+  color: #000;
+  text-decoration: underline;
+}
