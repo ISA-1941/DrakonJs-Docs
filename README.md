@@ -28,7 +28,7 @@ AI tools now write a great deal of code. But someone still has to judge whether 
 
 Every algorithm is presented as a DRAKON-diagram that generates corresponding JavaScript at the click of a button.
 
-DRAKON diagrams are an integral part of the programming process. In DrakonTech, readers work on an algorithm within its diagram and generate JavaScript from it automatically:
+DRAKON-diagrams are an integral part of the programming process. In DrakonTech, readers work on an algorithm within its diagram and generate JavaScript from it automatically:
 
 **Understand the problem → examine the diagram → modify the algorithm → generate JavaScript → run and test.**
 
